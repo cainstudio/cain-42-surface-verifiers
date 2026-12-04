@@ -1,0 +1,47 @@
+[
+ {
+  "bundle": "rvp-reviewer-packet-2026-11-29",
+  "seal": "OMEGA-000000846",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T22:34:20Z",
+  "sealed_merkle_root": "03bcf02487ef82947c751bcdbba11f3caa8c0e14a4f3cae74ab1dda3da1361ed",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "rsi-kit-3-2026-11-30",
+  "seal": "OMEGA-000001256",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T20:43:15Z",
+  "sealed_merkle_root": "169f08472ad1213c27e0f05461c9da716680f94af55460a56f680fb9cd9f91ae",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "rsi-kit-2-2026-11-30",
+  "seal": "OMEGA-000001067",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T17:48:53Z",
+  "sealed_merkle_root": "280acbc30a4211f1ce4987a2523983e3c099acafc32ea1e6490e3746bcd57b2b",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "gmy-assurance-succession-2026-11-29",
+  "seal": "OMEGA-000000838",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T22:21:54Z",
+  "sealed_merkle_root": "5300a26c35eca9c80c8d6e62b8991d21ff0923a108219b6fa5ee1f06fe087c2d",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "fdc-forecast-docket-2026-11-29",
+  "seal": "OMEGA-000000837",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T22:20:11Z",
+  "sealed_merkle_root": "4a6d395880181b88ac073ed889c8174fc921a088e77d3276a7a607253406046f",
+  "root_matches": true,
+  "study_verdict": "FORECAST_DOCKET_VERIFIED"
+ }
+]

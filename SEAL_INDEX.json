@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.omega_publication_seals.subset.v1",
+ "meaning": "The OMEGA seal recorded for each bundle in this repository, copied from the public seal index. A seal certifies that CAIN-42 re-ran the bundle's own verifier and the IP guard at sealed_at; it is not proof the claim is true.",
+ "seals": {
+  "rvp-reviewer-packet-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/rvp-reviewer-packet-2026-11-29/",
+   "decision_id": "fd_69ec9e39905b4f308bdb7155",
+   "ip_flagged": 0,
+   "merkle_root": "03bcf02487ef82947c751bcdbba11f3caa8c0e14a4f3cae74ab1dda3da1361ed",
+   "seal_label": "OMEGA-000000846",
+   "seal_number": 846,
+   "sealed_at": "2026-11-28T22:34:20Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_rvp_offline.py: exit 0 \u00b7 FDC OK: 5 members, 4 supported, 1 preserved negative"
+  },
+  "rsi-kit-3-2026-11-30": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/rsi-kit-3-2026-11-30/",
+   "decision_id": "fd_9eb099e61a964ed79b264fbc",
+   "ip_flagged": 0,
+   "merkle_root": "169f08472ad1213c27e0f05461c9da716680f94af55460a56f680fb9cd9f91ae",
+   "seal_label": "OMEGA-000001256",
+   "seal_number": 1256,
+   "sealed_at": "2026-11-30T20:43:15Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_rsi_kit3.py: exit 0 \u00b7 }"
+  },
+  "rsi-kit-2-2026-11-30": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/rsi-kit-2-2026-11-30/",
+   "decision_id": "fd_4e55a95d7e1f4f86bb04be6e",
+   "ip_flagged": 0,
+   "merkle_root": "280acbc30a4211f1ce4987a2523983e3c099acafc32ea1e6490e3746bcd57b2b",
+   "seal_label": "OMEGA-000001067",
+   "seal_number": 1067,
+   "sealed_at": "2026-11-30T17:48:53Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_rsi_kit2.py: exit 0 \u00b7 {\"passed\": 8, \"total\": 8, \"all_ok\": true}"
+  },
+  "gmy-assurance-succession-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/gmy-assurance-succession-2026-11-29/",
+   "decision_id": "fd_2d7ced8bf2e14be99644c383",
+   "ip_flagged": 0,
+   "merkle_root": "5300a26c35eca9c80c8d6e62b8991d21ff0923a108219b6fa5ee1f06fe087c2d",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000838",
+   "seal_number": 838,
+   "sealed_at": "2026-11-28T22:21:54Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  },
+  "fdc-forecast-docket-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/fdc-forecast-docket-2026-11-29/",
+   "decision_id": "fd_b44f25cdd526441388ca1b2e",
+   "ip_flagged": 0,
+   "merkle_root": "4a6d395880181b88ac073ed889c8174fc921a088e77d3276a7a607253406046f",
+   "seal_label": "OMEGA-000000837",
+   "seal_number": 837,
+   "sealed_at": "2026-11-28T22:20:11Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_fdc_offline.py: exit 0 \u00b7 OK: FDC verified \u2014 5 members re-run from clean copies, 4 supported, 1 preserved negative"
+  }
+ }
+}
